@@ -1,0 +1,62 @@
+assets/external/
+.web
+.states
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+
+# Python: bytecode y cachés
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Empaquetado de Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Herramientas de calidad y pruebas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Reflex: frontend compilado y estado temporal
+.web/
+.states/
+
+# Datos locales generados durante la ejecución
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+uploaded_files/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Editores e IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Registros y archivos temporales
+*.log
+*.tmp
+*.temp
+~$*
