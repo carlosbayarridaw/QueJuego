@@ -50,7 +50,7 @@ El usuario podrá registrar el progreso de un videojuego.
 
 ### RF-11 — Favoritos
 
-El usuario podrá marcar videojuegos como favoritos.
+El usuario podrá marcar como favoritos los videojuegos que ya estén en su biblioteca.
 
 ### RF-12 — Valoración y notas
 
@@ -58,27 +58,17 @@ El usuario podrá valorar videojuegos y guardar notas personales.
 
 ### RF-13 — Buscar juegos
 
-El usuario podrá buscar videojuegos utilizando el catálogo de RAWG.
+El usuario podrá buscar videojuegos utilizando el catálogo de IGDB.
 
 ### RF-14 — Descubrir
 
 El usuario podrá consultar videojuegos para descubrir nuevos títulos.
 
-### RF-15 — Vincular Steam
-
-El usuario podrá vincular su cuenta de Steam.
-
-### RF-16 — Importar biblioteca de Steam
-
-El sistema podrá importar la biblioteca del usuario desde Steam cuando sea posible.
-
-### RF-17 — Horas jugadas
-
-El sistema podrá obtener las horas jugadas desde Steam.
+> Los requisitos RF-15, RF-16 y RF-17 (integración con Steam) se han eliminado del alcance. Se mantiene la numeración para no romper referencias.
 
 ### RF-18 — Logros
 
-El sistema podrá obtener y mostrar logros de Steam cuando estén disponibles.
+El sistema mostrará los logros de un juego (datos de RAWG) y permitirá al usuario marcar los que ha obtenido.
 
 ### RF-19 — Juegos dominados
 
@@ -92,7 +82,7 @@ El usuario podrá consultar su perfil de jugador.
 
 El sistema mostrará estadísticas como:
 
-- horas jugadas;
+- horas jugadas (suma de las sesiones registradas);
 - juegos terminados;
 - juegos dominados;
 - platinos;
@@ -137,7 +127,7 @@ Los datos introducidos por el usuario deberán validarse antes de almacenarse.
 
 ### RNF-07 — APIs externas
 
-Los errores producidos por RAWG o Steam deberán gestionarse sin bloquear completamente la aplicación.
+Los errores producidos por IGDB o RAWG deberán gestionarse sin bloquear completamente la aplicación.
 
 ### RNF-08 — Usabilidad
 
